@@ -1,4 +1,6 @@
-#### 雷鳥
+<div align="center"><img src="https://github.com/takkii/grouse/blob/main/images/grouse.gif" alt="grouse image" title="logo"></div>
+<div align="center"><h2>雷鳥</h2></div>
+
 
 ```ruby
 @version = CoreNYM.version

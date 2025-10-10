@@ -3,9 +3,20 @@
 
 
 ```ruby
+# Use .env, nyasocon_sun_pg_win
 @version = CoreNYM.version
+
+# Tokyo timezone
 @himekuri = CoreNYM.koyomi
+
+# libgroonga version in pgroonga
 @pg_version = CoreNYM.pg_version
+
+# use case .gemspec
+CoreNYM.gem_version
+
+# grouse version
+CoreNYM.core_version
 ```
 
 ※ Rubyの欠片をまとめ、ライブラリ化しました。

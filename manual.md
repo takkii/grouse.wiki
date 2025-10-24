@@ -3,26 +3,22 @@
 
 
 ```ruby
-require 'nym'
+require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win
-@version = CoreNYM.version
+@version = version
 
 # Tokyo timezone
-@himekuri = CoreNYM.koyomi
+@himekuri = koyomi
 
 # libgroonga version in pgroonga
-@pg_version = CoreNYM.pg_version
+@pg_version = pg_version
 
 # use case .gemspec
-CoreNYM.gem_version
+gem_version
 
 # grouse version
-CoreNYM.core_version
-```
-
-```ruby
-require 'grouse'
+core_version
 
 # ipaddress(v4)
 eq_socket
@@ -32,4 +28,4 @@ udp_socket
 
 ※ Rubyの欠片をまとめ、ライブラリ化しました。
 
-[nym.rb](https://github.com/takkii/grouse/blob/main/lib/nym.rb) | [grouse.rb](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)
+GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)

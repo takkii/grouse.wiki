@@ -32,4 +32,4 @@ udp_socket
 
 ※ Rubyの欠片をまとめ、ライブラリ化しました。
 
-GitHub/[nym.rb](https://github.com/takkii/grouse/blob/main/lib/nym.rb) | [grouse.rb](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)
+[nym.rb](https://github.com/takkii/grouse/blob/main/lib/nym.rb) | [grouse.rb](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)

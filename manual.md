@@ -3,6 +3,8 @@
 
 
 ```ruby
+require 'nym'
+
 # Use .env, nyasocon_sun_pg_win
 @version = CoreNYM.version
 
@@ -17,6 +19,15 @@ CoreNYM.gem_version
 
 # grouse version
 CoreNYM.core_version
+```
+
+```ruby
+require 'grouse'
+
+# ipaddress(v4)
+eq_socket
+list_socket
+udp_socket
 ```
 
 ※ Rubyの欠片をまとめ、ライブラリ化しました。

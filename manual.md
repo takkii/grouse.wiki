@@ -1,5 +1,5 @@
 <div align="center"><img src="https://github.com/takkii/grouse/blob/main/images/grouse.gif" alt="grouse image" title="logo"></div>
-<div align="center"><h2>雷鳥</h2></div>
+<div align="center"><h2>grouse seen from the side like to Long-tailed Tit 🐦️</h2></div>
 
 
 ```ruby
@@ -26,6 +26,6 @@ list_socket
 udp_socket
 ```
 
-※ Rubyの欠片をまとめ、ライブラリ化しました。
+※ This project is library collected for piece of source code.
 
 GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)

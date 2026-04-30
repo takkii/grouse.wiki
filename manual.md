@@ -1,5 +1,5 @@
 <div align="center"><img src="https://github.com/takkii/grouse/blob/main/images/grouse.gif" alt="grouse image" title="logo"></div>
-<div align="center"><h2>grouse seen from the side like to Long-tailed Tit 🐦️</h2></div>
+<div align="center"><h2>grouse seen from the side like to Long-tailed Tit.</h2></div>
 
 
 ```ruby

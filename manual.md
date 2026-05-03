@@ -3,7 +3,7 @@
 
 
 ```ruby
-# v1.1.3
+# v1.1.4
 require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win
@@ -28,6 +28,9 @@ udp_socket
 
 # BrokenCircuit
 recommender_circuit(number_failure, within_times)
+
+# face-recognition result
+validation_check(card_naming, members_card, equal_password)
 ```
 
 ※ This project is library collected for piece of source code.

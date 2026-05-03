@@ -3,6 +3,7 @@
 
 
 ```ruby
+# v1.1.3
 require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win
@@ -24,6 +25,9 @@ core_version
 eq_socket
 list_socket
 udp_socket
+
+# BrokenCircuit
+recommender_circuit(number_failure, within_times)
 ```
 
 ※ This project is library collected for piece of source code.

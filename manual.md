@@ -3,7 +3,7 @@
 
 
 ```ruby
-# v1.1.5.1
+# v1.1.5.2
 require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win

@@ -46,6 +46,6 @@ enaga -d
 enaga -h
 ```
 
-※ This project is library collected for piece of source code.
+_※ This project is library collected for piece of source code._
 
 GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)

@@ -3,7 +3,7 @@
 
 
 ```ruby
-# v1.1.4
+# v1.1.5
 require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win
@@ -31,6 +31,19 @@ recommender_circuit(number_failure, within_times)
 
 # face-recognition result
 validation_check(card_naming, members_card, equal_password)
+
+# enaga version
+enaga
+# udp_socket
+enaga -a
+# list_socket
+enana -b
+# eq_socket
+enaga -c
+# Tokyo timezone
+enaga -d
+# help
+enaga -h
 ```
 
 ※ This project is library collected for piece of source code.

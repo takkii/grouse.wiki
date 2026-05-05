@@ -16,7 +16,7 @@ enaga -d
 enaga -h
 ```
 
-_※ After grouse install, execute be ablet to command enaga._
+_※ After grouse install, execute be able to command enaga._
 
 ```ruby
 require 'grouse'

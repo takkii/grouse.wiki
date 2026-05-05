@@ -1,9 +1,24 @@
 <div align="center"><img src="https://github.com/takkii/grouse/blob/main/images/grouse.gif" alt="grouse image" title="logo"></div>
 <div align="center"><h2>grouse seen from the side like to Long-tailed Tit.</h2></div>
 
+```markdown
+# enaga version
+enaga
+# udp_socket
+enaga -a
+# list_socket
+enana -b
+# eq_socket
+enaga -c
+# Tokyo timezone
+enaga -d
+# help
+enaga -h
+```
+
+_※ After grouse install, execute be ablet to command enaga._
 
 ```ruby
-# v1.1.5.2
 require 'grouse'
 
 # Use .env, nyasocon_sun_pg_win
@@ -31,21 +46,8 @@ recommender_circuit(number_failure, within_times)
 
 # face-recognition result
 validation_check(card_naming, members_card, equal_password)
-
-# enaga version
-enaga
-# udp_socket
-enaga -a
-# list_socket
-enana -b
-# eq_socket
-enaga -c
-# Tokyo timezone
-enaga -d
-# help
-enaga -h
 ```
 
 _※ This project is library collected for piece of source code._
 
-GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb)
+GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb) | rubygems/[grouse](https://rubygems.org/gems/grouse) | Updated_v1.1.5.2

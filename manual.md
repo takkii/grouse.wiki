@@ -53,6 +53,7 @@ _※ This project is library collected for piece of source code._
 GitHub: takkii/[grouse](https://github.com/takkii/grouse) | rubygems/[grouse](https://rubygems.org/gems/grouse) | Updated_v1.1.6
 
 ```markdown
+# 2026/05/07
 サーキットブレーカーは下記文献を参考に制作しました。
 ```
 

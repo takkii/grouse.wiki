@@ -51,3 +51,9 @@ validation_check(card_naming, members_card, equal_password)
 _※ This project is library collected for piece of source code._
 
 GitHub: takkii/[grouse](https://github.com/takkii/grouse) | rubygems/[grouse](https://rubygems.org/gems/grouse) | Updated_v1.1.6
+
+```markdown
+サーキットブレーカーは下記文献を参考に制作しました。
+```
+
+参考文献: [研鑽Rubyプログラミング ― 実践的なコードのための原則とトレードオフ](https://www.lambdanote.com/products/polished-ruby)

@@ -50,4 +50,4 @@ validation_check(card_naming, members_card, equal_password)
 
 _※ This project is library collected for piece of source code._
 
-GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb) | rubygems/[grouse](https://rubygems.org/gems/grouse) | Updated_v1.1.5.2
+GitHub: takkii/[grouse](https://github.com/takkii/grouse/blob/main/lib/grouse.rb) | rubygems/[grouse](https://rubygems.org/gems/grouse) | Updated_v1.1.6

@@ -44,8 +44,11 @@ udp_socket
 # BrokenCircuit
 recommender_circuit(number_failure, within_times)
 
-# face-recognition result
+# face_recognition_result
 validation_check(card_naming, members_card, equal_password)
+
+# validate_ipaddress
+ipaddress_certification(udp_socket, list_socket)
 ```
 
 _※ This project is library collected for piece of source code._
